@@ -82,10 +82,7 @@ export default function StorykiaPage() {
               ['Prototype', 'Paper, then a cardboard prototype built to scale, then a works-like version.'],
               ['Test', 'Wizard of Oz simulated a voice-based kiosk in a real museum setting.'],
             ]} />
-            <details className="cp-more">
-              <summary>Read the full details</summary>
-              <p>This was graduate school coursework meant to hone rapid prototyping skills. We kept the design process simple and put the focus on material selection and fast iteration cycles, to produce a looks-like, works-like prototype. The first step was to frame the design problem.</p>
-            </details>
+            <p className="cp-l">This was graduate school coursework meant to hone rapid prototyping skills. We kept the design process simple and put the focus on material selection and fast iteration cycles, to produce a looks-like, works-like prototype. The first step was to frame the design problem.</p>
             <Grid items={[['Kiosk concept: choose your guide', concept1Img], ['Kiosk concept: put on the headphones', concept2Img]]} />
           </section>
 
@@ -156,10 +153,7 @@ export default function StorykiaPage() {
               ['Functionality', 'Interactive cards and headphones.'],
               ['User journey', 'Refine the flow.'],
             ]} />
-            <details className="cp-more">
-              <summary>Read the full details</summary>
-              <p>We assume each museum segment has one to three kiosks. Users pick their own character and tour guide to build a relationship, and the guide changes appearance with each segment's theme. The character lets users choose a topic they're curious about or recommends one. Finally, the kiosk makes a souvenir, and the card saves their preferences for the next kiosk.</p>
-            </details>
+            <p className="cp-l">We assume each museum segment has one to three kiosks. Users pick their own character and tour guide to build a relationship, and the guide changes appearance with each segment's theme. The character lets users choose a topic they're curious about or recommends one. Finally, the kiosk makes a souvenir, and the card saves their preferences for the next kiosk.</p>
             <h3>3. "Works like" prototype: how it functions</h3>
             <p className="cp-l">This version focused on the technical side so users could feel how the final product works. We added digital interaction screens and the VR character, and used multiple tablet screens for an immersive experience.</p>
             <Grid items={[['Works-like prototype, iteration 2', iteration2Img], ['Key additions: hologram and interactive screen', additionsImg]]} maxWidth={360} />
