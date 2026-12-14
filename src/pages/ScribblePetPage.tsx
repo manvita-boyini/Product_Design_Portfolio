@@ -165,7 +165,7 @@ export default function ScribblePetPage() {
 
           <section className="cp-sec" id="story">
             <p className="cp-eb">The story</p>
-            <h2>Scribby, a pet that ties the skills together</h2>
+            <h2>Scribby, an icon that ties the skills together</h2>
             <p className="cp-l" style={{ maxWidth: 'none' }}>The player takes on the role of an artist working on a project. They begin by tracing images, allowing the game to assess their skill level. When they hear a noise and investigate, they discover Scribby, a playful pet. Their goal is to catch him, give him a bath, and dry him off.</p>
             <div className="cp-g" style={{ gridTemplateColumns: '1fr' }}>
               <Fig label="Find Scribby" src={findScribby} title="Find Scribby" text="This game is designed to find Scribby as he hides at different spots in the scene. As the Wacom tablet surface maps the drawing screen. This game will help the player become accustomed to the dimensions of the drawing tablet and the working space by helping them memorise how far their hand can move while drawing." />
