@@ -116,6 +116,7 @@ export const projects: Project[] = [
       'A mobile app that helps users ease their body and mind for bedtime with calming melodies, guided meditations and exercises. An individual case study done before grad school.',
     image: { src: sleepy, alt: 'Sleepy app demo', width: 1920, height: 1080 },
     ctaLabel: 'Read more',
+    href: '#/projects/sleepy',
   },
   {
     slug: 'storykia',
