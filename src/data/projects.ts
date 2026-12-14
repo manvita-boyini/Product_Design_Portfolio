@@ -128,6 +128,7 @@ export const projects: Project[] = [
       'An interactive kiosk for an art museum that blends holographic and voice-activated design into an immersive experience. Coursework project from my first semester of grad school.',
     image: { src: storykia, alt: 'Storykia kiosk demo', width: 1194, height: 834 },
     ctaLabel: 'Read more',
+    href: '#/projects/storykia',
   },
   {
     slug: 'makey-makey-interactive-clothing',
