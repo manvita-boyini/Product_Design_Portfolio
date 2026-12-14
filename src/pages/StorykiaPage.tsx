@@ -82,7 +82,7 @@ export default function StorykiaPage() {
               ['Prototype', 'Paper, then a cardboard prototype built to scale, then a works-like version.'],
               ['Test', 'Wizard of Oz simulated a voice-based kiosk in a real museum setting.'],
             ]} />
-            <p className="cp-l">This was graduate school coursework meant to hone rapid prototyping skills. We kept the design process simple and put the focus on material selection and fast iteration cycles, to produce a looks-like, works-like prototype. The first step was to frame the design problem.</p>
+            <p className="cp-l">This graduate school project focused on developing rapid prototyping skills. We kept the design process simple, prioritizing material selection and quick iteration cycles to create a prototype that looked and worked like the intended product. We began by defining the design problem.</p>
             <Grid items={[['Kiosk concept: choose your guide', concept1Img], ['Kiosk concept: put on the headphones', concept2Img]]} />
           </section>
 
