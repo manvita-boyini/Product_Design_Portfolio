@@ -62,7 +62,7 @@ export default function ScribblePetPage() {
       </div>
       <header className="cp-hero">
         <span className="cp-chip">Capstone · Game design · UX research</span>
-        <h1>Scribby: learning a drawing tablet through play</h1>
+        <h1>Scribby: Learning to Draw Through Play</h1>
         <div className="cp-meta">
           <div><span>Project</span>Individual capstone</div>
           <div><span>Timeline</span>8 months</div>
@@ -78,13 +78,13 @@ export default function ScribblePetPage() {
         <main className="cp-main">
           <section className="cp-sec" id="overview" style={{ paddingTop: 8 }}>
             <p className="cp-eb">Overview</p>
-            <h2>How can we stop beginners from abandoning their first drawing tablet?</h2>
-            <p className="cp-l">Non-screen tablets from brands like Wacom and Huion are affordable and sturdy, which makes them a popular first purchase. But hand-eye coordination is hard, so new users end up learning the tablet instead of learning to draw. They get frustrated and quit.</p>
-            <div className="cp-call">The goal: reduce the learning curve so artists moving from traditional to digital media enjoy the process and keep going.</div>
+            <h2>How might we help beginners stick with their first drawing tablet?</h2>
+            <p className="cp-l">Non-screen tablets from brands like Wacom and Huion are affordable and durable, making them a popular starting point for beginners. However, the hand-eye coordination required can make learning frustrating. Instead of focusing on drawing, beginners struggle to get comfortable with the tablet itself, often leading them to give up.</p>
+            <div className="cp-call">The goal: make the transition from traditional to digital drawing easier and more enjoyable, so beginners stay motivated to keep creating.</div>
             <Trio items={[
-              ['Understand', 'Contextual inquiry with 4 users across a tablet, an iPad, and paper.'],
+              ['Understand', 'Conducted contextual inquiry with 4 users across a tablet, an iPad, and paper.'],
               ['Learn from games', "Studied how Astro's Playroom and research on edugames teach through play."],
-              ['Design', 'A tech demo with three games and a story, Scribby, to build muscle memory.'],
+              ['Design', 'A hands-on tech demo featuring three games and a story-based experience with Scribby, designed to help beginners build drawing muscle memory.'],
             ]} />
             <p style={{ margin: '8px 0 0' }}>
               <a className="cp-btn" href={PROTOTYPE_URL} target="_blank" rel="noopener noreferrer">Try the prototype →</a>
@@ -102,17 +102,17 @@ export default function ScribblePetPage() {
             <div className="cp-call">How might we improve engagement by reducing the learning curve of a non-screen tablet for a first-time user?</div>
             <h3>My first frame was wrong, and feedback showed it.</h3>
             <div className="cp-g" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
-              <Fig label="Design frame 1" src={designFrame1} maxWidth={260} title="Frame 1: a resource bank" text="A software aid that gathers tutorials for overwhelmed beginners. Feedback from Prof. Colin: it missed the core pain points and pulled the project into a different space." />
-              <Fig label="Design frame 2" src={designFrame2} maxWidth={260} title="Frame 2: the tablet itself" text="Users lack the skill to make art, but the real problem is understanding how the tablet works and staying motivated to learn it through repetition." />
+              <Fig label="Design frame 1" src={designFrame1} maxWidth={260} title="Frame 1: a resource bank" text="A tutorial-gathering tool for overwhelmed beginners. However, feedback from Prof. Colin highlighted that it missed the core user pain points and shifted the project away from its original goal." />
+              <Fig label="Design frame 2" src={designFrame2} maxWidth={260} title="Frame 2: the tablet itself" text="Beginners don't necessarily lack drawing skills; they struggle to understand how the tablet works and stay motivated through the repetition needed to build muscle memory." />
             </div>
           </section>
 
           <section className="cp-sec" id="research">
             <p className="cp-eb">Research</p>
-            <h2>Watching people draw revealed where the gaps are.</h2>
+            <h2>Watching people draw using the tablet revealed where the gaps are</h2>
             <h3>Primary research: contextual inquiry</h3>
-            <p className="cp-l">I watched 4 users (1 professional, 2 amateurs, 1 beginner) draw while thinking aloud, and asked about their background, skill level, and tools.</p>
-            <p className="cp-l">I changed my plan after the first sessions. Most artists who started on Wacom had since moved to iPads, so each participant drew on a tablet, an iPad, and paper. That let them compare the three directly.</p>
+            <p className="cp-l">I observed four users (one professional, two amateurs, and one beginner) drawing while thinking aloud. I also asked about their experience, skill level, and tools.</p>
+            <p className="cp-l">After the first sessions, I adjusted my approach. Since most participants who started with Wacom had moved to iPads, I asked each person to draw on a tablet, an iPad, and paper. This allowed them to compare the experience across all three.</p>
             <Ph label="Contextual inquiry photos" src={contextualInquiry} />
             <p className="cp-cap">Contextual inquiry sessions</p>
             <h3>What I found</h3>
@@ -125,52 +125,52 @@ export default function ScribblePetPage() {
             ]} />
             <div className="cp-call">The real barrier is motivation. Most users lost interest after a week without improvement and abandoned the skill.</div>
             <h3>Secondary research: how the tablet works</h3>
-            <p className="cp-l">I used my own Wacom tablet, noted the problems I hit, and read user manuals and the r/wacom community to understand the technology.</p>
+            <p className="cp-l">I tested the experience using my own Wacom tablet, documented the challenges I encountered, and reviewed user manuals and the r/wacom community to better understand the technology and common user frustrations.</p>
+            <More>Here’s what I learned: Screen mapping lets users draw with precise, absolute positioning, similar to pen and paper, while keeping their eyes on the screen. Pressure sensitivity controls line thickness, opacity, and texture based on how hard users press. Customizable pen buttons provide quick access to actions like undo, while the lightweight, battery-free design helps reduce hand fatigue.</More>
             <Trio items={[
               ['Screen mapping', 'Aligns the tablet surface with the display, so a point on the tablet matches a point on screen.'],
               ['The pen', 'An electromagnetic grid powers a battery-free pen that reports position, pressure, and tilt in real time.'],
             ]} />
-            <More>Screen mapping mimics drawing on paper, gives precise absolute positioning, adjusts by software, and reduces eye strain by letting users look at the screen. The pen's pressure sensitivity varies line thickness, opacity, and texture. Customizable buttons handle actions like undo, and the lightweight, battery-free design cuts hand fatigue.</More>
             {/* Same two equal columns as the text above, so each image lines up with its text (trim is a percent of the column). Measured tablet bodies: 506/542px vs 415/582px wide, so the tablet image is 1/1.31 = 76.3% of its column to make both bodies render the same size. */}
             <div className="cp-g" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', alignItems: 'end' }}>
               <Ph label="How a Wacom tablet works" src={wacomTablet} maxWidth="76.3%" trim={2.8} />
               <Ph label="How a Wacom pen works" src={wacomPen} trim={2.7} />
             </div>
-            <h3>Inspiration: learning through play</h3>
-            <p className="cp-l">The PlayStation 5 ships with Astro's Playroom, a free game that teaches the controller's haptics and triggers through play. I imagined the same for a drawing tablet: a game that teaches the device, not drawing technique, and builds muscle memory.</p>
+            <h3>Inspiration for learning through play</h3>
+            <p className="cp-l">The PlayStation 5 comes with Astro’s Playroom, a free game that teaches players how to use the controller through play. Inspired by this, I explored a similar idea for drawing tablets: a game that helps beginners learn the tablet's features and build muscle memory, rather than teaching them how to draw.</p>
             <Ph label="Astro's Playroom" src={astro} />
             <Trio items={[
               ['Viola et al., 2021', 'Edugames boost motivation and cognitive skills like memory and problem-solving.'],
               ['Brett et al., 2022', 'An RPG-style game taught adult beginners musical notation through rote learning.'],
               ['Fowler, 2013', "A method that uses eye tracking to measure learning and fun in children's games."],
             ]} />
-            <More>Together, these suggested that interactive games can make repetitive practice enjoyable and less intimidating, which helps new users keep exploring instead of quitting.</More>
+            <p className="cp-l" style={{ maxWidth: 'none' }}>Together, these suggested that interactive games can make repetitive practice enjoyable and less intimidating, which helps new users keep exploring instead of quitting.</p>
           </section>
 
           <section className="cp-sec" id="games">
             <p className="cp-eb">Design</p>
-            <h2>Three games, each teaching one tablet skill.</h2>
-            <p className="cp-l">The games are adapted from ones people already know, so users keep their eyes on the screen instead of glancing down at the tablet. That builds muscle memory and eases the loss of hand-eye coordination.</p>
+            <h2>Three games, each focused on a core tablet skill</h2>
+            <p className="cp-l">The games build on familiar mechanics, letting users focus on the screen instead of looking down at the tablet. With repeated play, they develop muscle memory and become more comfortable with the hand-eye coordination digital drawing requires.</p>
             <div className="cp-g" style={{ gridTemplateColumns: '1fr' }}>
-              <Fig label="GIF: game idea 1" src={game1} title="1 · Know the boundaries" text="A Whac-A-Mole-style game: tap targets across the screen to learn how far the tablet reaches." />
-              <Fig label="GIF: game idea 2" src={game2} title="2 · Explore pressure" text="Press to move a blob to the endpoint. Pressure sets its speed and path, and its streaks show the stroke." />
-              <Fig label="GIF: game idea 3" src={game3} title="3 · Combine both" text="A Flappy Bird-style game: pressure controls height while the pen steers around obstacles." />
+              <Fig label="GIF: game idea 1" src={game1} title="1 · Know the boundaries" text="This Whac-A-Mole-inspired game helps users understand the tablet's active drawing area. By tapping targets scattered across the screen, they learn its physical boundaries and build spatial awareness through repetition." />
+              <Fig label="GIF: game idea 2" src={game2} title="2 · Explore pressure" text="This game teaches users how pen pressure affects digital input. By pressing harder or softer to guide a blob toward its target, users see how pressure changes movement and the strokes it leaves behind." />
+              <Fig label="GIF: game idea 3" src={game3} title="3 · Combine both" text="Inspired by Flappy Bird, this game combines the skills learned in the previous two games. Users control a flying blob by adjusting pen pressure to change its height and moving the pen across the tablet to avoid obstacles. It reinforces pressure control and spatial awareness through play." />
             </div>
             <h3>Feedback changed the game flow.</h3>
             <div className="cp-g" style={{ gridTemplateColumns: '1fr' }}>
-              <Fig label="Game flow 1" src={gameFlow1} title="Flow 1: levels with gates" text="The game detects the device, sets difficulty from warm-up drawings, runs levels, and ends with a redraw and analysis. Feedback: blocking progress until a skill is mastered could cost motivation." />
-              <Fig label="Game flow 2" src={gameFlow2} title="Flow 2: continuous play" text="I removed levels. A plotline carries users forward, they can fail as often as they like, and a final assessment points to what to replay." />
+              <Fig label="Game flow 1" src={gameFlow1} title="Flow 1: levels with gates" text="The game detects the tablet, uses a warm-up drawing to set the difficulty, and guides users through a series of levels. It ends with a final drawing and progress review. However, feedback highlighted that requiring users to master each skill before moving forward could hurt motivation." />
+              <Fig label="Game flow 2" src={gameFlow2} title="Flow 2: continuous play" text="I removed the level-based progression and introduced a story that guides users through the experience. They can retry activities as many times as they like without being blocked, and a final assessment recommends which games to revisit for more practice." />
             </div>
           </section>
 
           <section className="cp-sec" id="story">
             <p className="cp-eb">The story</p>
-            <h2>Scribby, a pet that ties the skills together.</h2>
-            <p className="cp-l">The player imagines being an artist working on a project. They trace images so the game can gauge their level. Then they hear a noise, go to look, and meet Scribby. The goal: catch him, give him a bath, and dry him.</p>
+            <h2>Scribby, a pet that ties the skills together</h2>
+            <p className="cp-l" style={{ maxWidth: 'none' }}>The player takes on the role of an artist working on a project. They begin by tracing images, allowing the game to assess their skill level. When they hear a noise and investigate, they discover Scribby, a playful pet. Their goal is to catch him, give him a bath, and dry him off.</p>
             <div className="cp-g" style={{ gridTemplateColumns: '1fr' }}>
-              <Fig label="Find Scribby" src={findScribby} title="Find Scribby" text="He hides around the scene. Finding him teaches how far a hand can move across the tablet, since it maps to the screen." />
-              <Fig label="Scribby Jump" src={scribbyJump} title="Scribby Jump" text="He leaps from platform to platform to escape the shower. More pen pressure means a longer jump, so players learn to control it." />
-              <Fig label="Scribby Dry" src={scribbyDry} title="Scribby Dry" text="Control the hairdryer with pressure. Press too hard and he runs away, so players combine both skills." />
+              <Fig label="Find Scribby" src={findScribby} title="Find Scribby" text="This game is designed to find Scribby as he hides at different spots in the scene. As the Wacom tablet surface maps the drawing screen. This game will help the player become accustomed to the dimensions of the drawing tablet and the working space by helping them memorise how far their hand can move while drawing." />
+              <Fig label="Scribby Jump" src={scribbyJump} title="Scribby Jump" text="In this game, Scribby tries to run away from the showerhead by jumping from platform to platform. The player controls Scribby’s jumping distance by applying different pressure. When the user applies little pressure Scibby can’t reach the finish point and the user loses. When the user applies more pressure Scribby can reach the finish point and the user scores. This is designed to help users grasp the pressure sensitivity of the digital pen which is a crucial skill to learn to control brush strokes." />
+              <Fig label="Scribby Dry" src={scribbyDry} title="Scribby Dry" text="Once the user has mastered understanding the Pressure Sensitivity of the Digital Pen and the Physical Extent of the Drawing Tablet, the final game combines this knowledge and puts the user’s skills to the test. The goal is to apply the right amount of pressure to control the hairdryer. If they press too hard Scribby gets scared and runs away causing the player to chase Scribby down." />
             </div>
             <p style={{ margin: '8px 0 0' }}>
               <a className="cp-btn" href={PROTOTYPE_URL} target="_blank" rel="noopener noreferrer">Try the prototype →</a>
@@ -191,11 +191,11 @@ export default function ScribblePetPage() {
             <p className="cp-eb">Reflection</p>
             <h2>What I learned</h2>
             <Trio items={[
-              ['Being OK with not knowing', 'I knew why I wanted to solve this but never how. That uncertainty was uncomfortable, and it made explaining my idea hard at first.'],
-              ['Pushing past a wall', "At the end of the third semester my answer was wrong and I'd strayed too far. I avoided the project for a while, then came back."],
-              ['Ideas come from anywhere', 'Watching my 8-year-old cousin respond to a math game made me dig into gamified learning, which became the answer.'],
+              ['Being OK with not knowing', "I knew why I wanted to do this project but was always unsure how. Not knowing the end result scared me, and it made my idea hard to explain during the early gallery walks. This project taught me to be okay with that."],
+              ['Pushing past a wall', "At the end of third semester I thought I had an answer, only to find it was wrong and I had strayed too far. I avoided thinking about the project for a while, then kept pushing after hitting that wall."],
+              ['Ideas come from anywhere', "I had considered gamification but wasn't a fan of it. Over winter break, I watched my sister teach my 8-year-old cousin math through a game, and it worked on someone who would do anything to avoid homework. That made me want to read more about gamified learning."],
             ]} />
-            <p className="cp-l">I'm carrying this mindset into my job search: not knowing what's next is uneasy, but another opportunity is waiting.</p>
+            <p className="cp-l" style={{ maxWidth: 'none' }}>There is always another opportunity that may feel crazy at first and turn out to be the best one. I'm taking this mindset into my job search. Not knowing is tough and uneasy, but I'm sure an exciting opportunity is waiting for me.</p>
           </section>
         </main>
       </div>
