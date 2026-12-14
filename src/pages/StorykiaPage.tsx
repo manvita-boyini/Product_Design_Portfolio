@@ -88,7 +88,7 @@ export default function StorykiaPage() {
 
           <section className="cp-sec" id="research">
             <p className="cp-eb">Research</p>
-            <h2>Observing real behavior showed why visitors disengage.</h2>
+            <h2>Observing visitors revealed where and why they disengage</h2>
             <p className="cp-l">Our methods centered on watching what visitors already do in the existing museum.</p>
             <h3>1. User observation: write-ups aren't inviting</h3>
             <p className="cp-l">We observed visitors at the Eskenazi Museum of Art as they looked at artifacts and paintings. The artwork descriptions weren't inviting enough to draw them in.</p>
