@@ -108,7 +108,7 @@ export default function StorykiaPage() {
 
           <section className="cp-sec" id="design">
             <p className="cp-eb">Design</p>
-            <h2>The kiosk should highlight the artwork, not compete with it.</h2>
+            <h2>The kiosk should highlight the artwork, not compete with it</h2>
             <h3>Initial ideation: what we kept and cut</h3>
             <p className="cp-l">Our first concepts included a draw-on-screen feature, interactive kits, an adjustable screen or projector, visitor-to-visitor interaction, and a wall mount that doubles as a digital painting.</p>
             <Trio items={[
@@ -125,7 +125,7 @@ export default function StorykiaPage() {
 
           <section className="cp-sec" id="prototypes">
             <p className="cp-eb">Prototypes</p>
-            <h2>Three prototype stages showed our progress and our limits.</h2>
+            <h2>Three prototype stages showed our progress and our limits</h2>
             <h3>1. Paper prototype: cheap and fast</h3>
             <p className="cp-l">We built a rough version from scrap material. We sketched the user flow, made paper 3D models of the kiosk's ergonomics, and used cards as screens, with paper, popsicle sticks, and glue holding it together.</p>
             <Img label="Paper prototype" src={paperImg} maxWidth={560} />
@@ -162,7 +162,7 @@ export default function StorykiaPage() {
 
           <section className="cp-sec" id="reflection">
             <p className="cp-eb">Reflection</p>
-            <h2>What I learned.</h2>
+            <h2>What I learned</h2>
             <Trio items={[
               ['Prototyping builds empathy', 'Several stages helped the team empathize with users and refine the final experience.'],
               ['Letting go of perfectionism', "With an architecture background, I wanted every model exact. This project taught me a low-fidelity prototype doesn't have to be perfect. We're testing features, and the process is iterative."],
