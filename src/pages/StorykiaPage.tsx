@@ -89,7 +89,7 @@ export default function StorykiaPage() {
           <section className="cp-sec" id="research">
             <p className="cp-eb">Research</p>
             <h2>Observing visitors revealed where and why they disengage</h2>
-            <p className="cp-l">Our methods centered on watching what visitors already do in the existing museum.</p>
+            <p className="cp-l">We focused on observing how visitors naturally interact with the existing museum experience.</p>
             <h3>1. User observation: write-ups aren't inviting</h3>
             <p className="cp-l">We observed visitors at the Eskenazi Museum of Art as they looked at artifacts and paintings. The artwork descriptions weren't inviting enough to draw them in.</p>
             <Grid items={[['Visitors looking at paintings in the museum', observationImg], ['An artwork write-up beside a painting', writeupImg]]} />
