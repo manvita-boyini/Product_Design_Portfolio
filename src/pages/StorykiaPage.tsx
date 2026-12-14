@@ -74,8 +74,8 @@ export default function StorykiaPage() {
           <section className="cp-sec" id="overview" style={{ paddingTop: 8 }}>
             <p className="cp-eb">Overview</p>
             <h2>How might we leave a lasting impression through a voice-based kiosk?</h2>
-            <p className="cp-l">Museums are a fun way to learn about history, civilizations, cultures, and art. But the experience stays in the building: once visitors leave, they can barely recall it.</p>
-            <p className="cp-l">Our goal was to bridge the present with the past and its implications for the future through an interactive kiosk. We chose a voice-based kiosk because it's more accessible and can deliver a rich, immersive experience.</p>
+            <p className="cp-l">Museums offer engaging ways to explore history, civilizations, cultures, and art. But the experience often ends when visitors leave, making it difficult to retain what they've learned.</p>
+            <p className="cp-l">Our goal was to connect the past, present, and future through an interactive kiosk. We chose a voice-based experience to make it more accessible, engaging, and immersive.</p>
             <div className="cp-call">3 prototype stages in 6 weeks: paper, feels-like, and works-like.</div>
             <Trio items={[
               ['Observe', 'Watched visitors and interviewed staff at a museum of art.'],
