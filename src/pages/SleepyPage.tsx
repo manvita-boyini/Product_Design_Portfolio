@@ -74,7 +74,7 @@ export default function SleepyPage() {
       </div>
       <header className="cp-hero">
         <span className="cp-chip">First UX project · Mobile app · Health</span>
-        <h1>Sleepy: an app that helps people with insomnia wind down</h1>
+        <h1>Sleepy: A wind-down app for people with insomnia</h1>
         <div className="cp-meta">
           <div><span>Project</span>Individual case study</div>
           <div><span>Timeline</span>4 weeks</div>
@@ -90,28 +90,25 @@ export default function SleepyPage() {
         <main className="cp-main">
           <section className="cp-sec" id="overview" style={{ paddingTop: 8 }}>
             <p className="cp-eb">Overview</p>
-            <h2>How can an app help people manage chronic insomnia and feel less alone?</h2>
-            <p className="cp-l">Insomnia means difficulty falling or staying asleep, or sleep that doesn't restore you, even when you have time to rest. It affects daily functioning, mood, and quality of life.</p>
+            <h2>How might we help people manage chronic insomnia while feeling more supported and less alone?</h2>
+            <p className="cp-l" style={{ maxWidth: 'none' }}>Insomnia is a sleep disorder that makes it difficult to fall asleep, stay asleep, or wake up feeling rested, even when you have enough time to sleep. It can affect daily functioning, mood, and overall quality of life.</p>
             <div className="cp-call">10–30% of the general population experiences chronic insomnia.</div>
-            <h3>The solution: wind down, tune out, connect.</h3>
-            <p className="cp-l">Sleepy helps users calm their body and mind before bed with soothing sounds and guided activities. If sleep still won't come, they can chat with others who are awake too.</p>
+            <h3>The solution: Wind down, switch off, and connect</h3>
+            <p className="cp-l" style={{ maxWidth: 'none' }}>Sleepy helps users calm their body and mind before bed with soothing sounds and guided activities. If sleep still won't come, they can chat with others who are awake too.</p>
             <Trio items={[
               ['Wind down', 'Soothing melodies, guided meditations, and exercises prepare body and mind for bed.'],
               ['Stay on track', "Rate each night's sleep and follow a bedtime routine with reminders."],
-              ["Don't go it alone", 'Anonymous chat with fellow insomnia sufferers when sleep stays out of reach.'],
+              ["You're not alone in this", 'Anonymous chats with others experiencing insomnia when sleep feels out of reach.'],
             ]} />
             <Ph label="Sleepy app screens" src={headerMockupImg} />
             <Grid min={150} items={[['Home screen animation', homeImg], ['Home screen', homeScreen], ['Sound mixer animation', soundsImg]]} maxWidth={260} />
             <h3>Why non-pharmaceutical?</h3>
-            <p className="cp-l">Sedative-hypnotics are usually limited to short-term use because of side effects and the risk of dependence. Relaxation techniques, sleep hygiene education, and stimulus control play a larger role in managing insomnia over time.</p>
-            <details className="cp-more">
-              <summary>Read the full details</summary>
-              <p>Insomnia may not always be cured in the traditional sense, but it can often be effectively managed. The goal of treatment is to improve sleep quality, duration, and overall well-being.</p>
-            </details>
+            <p className="cp-l">Sedative-hypnotics are generally recommended only for short-term use due to potential side effects and dependence. Long-term insomnia management focuses more on relaxation techniques, healthy sleep habits, and stimulus control.</p>
+            <p className="cp-l">Insomnia may not always be cured in the traditional sense, but it can often be effectively managed. The goal of treatment is to improve sleep quality, duration, and overall well-being.</p>
           </section>
           <section className="cp-sec" id="process">
             <p className="cp-eb">Design process</p>
-            <h2>A waterfall process let me learn each UX phase in order.</h2>
+            <h2>The waterfall process helped me learn each phase of UX design step by step</h2>
             <p className="cp-l">This was my very first UX project. I chose waterfall, a sequential approach, so I could teach myself what happens in each phase of a design project.</p>
             <Trio items={[
               ['Research', 'Competitive analysis, survey, personas, journey map, empathy map.'],
@@ -122,7 +119,7 @@ export default function SleepyPage() {
           </section>
           <section className="cp-sec" id="research">
             <p className="cp-eb">Research</p>
-            <h2>Five methods gave a holistic view of users' pain points.</h2>
+            <h2>Five methods gave a holistic view of users' pain points</h2>
             <p className="cp-l" style={{ maxWidth: 'none' }}>I picked methods to get the most out of user data while learning the process. Each one fed the next.</p>
             <h3>1. Competitive analysis: finding the gaps</h3>
             <p className="cp-l" style={{ maxWidth: 'none' }}>I studied existing sleep services for their strengths and weaknesses. That revealed gaps and design spaces to work in.</p>
@@ -147,7 +144,7 @@ export default function SleepyPage() {
           </section>
           <section className="cp-sec" id="design">
             <p className="cp-eb">Final design</p>
-            <h2>Form follows function: every decision came from the research.</h2>
+            <h2>Form follows function: every decision came from the research</h2>
             <h3>1. Site map</h3>
             <p className="cp-l">The site map lays out the information architecture and how screens connect, so the flow stays logical and gaps or redundancies show up early.</p>
             <Ph label="Site map" src={sitemapImg} maxWidth={520} />
@@ -170,7 +167,7 @@ export default function SleepyPage() {
           </section>
           <section className="cp-sec" id="reflection">
             <p className="cp-eb">Reflection</p>
-            <h2>What I'd do differently.</h2>
+            <h2>What I'd do differently</h2>
             <p className="cp-l">This was my first UX project, and looking back, several things could improve.</p>
             <Trio items={[
               ['Iterate more', 'A more iterative process would have kept the project from feeling restrictive.'],
