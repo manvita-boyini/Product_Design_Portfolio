@@ -4,7 +4,7 @@
  */
 export const links = {
   designLab: '',
-  behance: '',
-  medium: '',
-  linkedin: '',
+  behance: 'https://www.behance.net/Manvita_Boyini',
+  medium: 'https://medium.com/@manvitaboyini',
+  linkedin: 'https://www.linkedin.com/in/manvita-boyini-440936213/',
 } as const

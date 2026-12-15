@@ -2,7 +2,7 @@ import { links } from '../data/links'
 import Button from './Button'
 import './ClosingBand.css'
 
-const social = [
+const social: { label: string; href: string }[] = [
   { label: 'Behance', href: links.behance },
   { label: 'Medium', href: links.medium },
   { label: 'LinkedIn', href: links.linkedin },
