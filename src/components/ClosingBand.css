@@ -2,10 +2,10 @@
   text-align: center;
   background: var(--burg);
   margin: 0;
-  padding: 80px 24px;
+  padding: 40px 24px 16px;
   box-shadow: 0 0 0 100vmax var(--burg);
   clip-path: inset(0 -100vmax);
 }
-.closing h2 { font-size: 32px; max-width: 520px; margin: 0 auto 20px; color: var(--sky); }
-.closing .btn { background: var(--sky); color: var(--burg); }
-.links { display: flex; gap: 20px; justify-content: center; font-size: 14px; color: var(--sky); margin-top: 24px; }
+.closing h2 { font-size: 22px; max-width: 520px; margin: 0 auto 12px; color: var(--sky); }
+.closing .btn { background: var(--green); color: var(--ink); }
+.links { display: flex; gap: 20px; justify-content: center; font-size: 14px; color: var(--sky); margin-top: 12px; }
