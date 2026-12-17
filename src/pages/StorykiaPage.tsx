@@ -90,19 +90,19 @@ export default function StorykiaPage() {
             <p className="cp-eb">Research</p>
             <h2>Observing visitors revealed where and why they disengage</h2>
             <p className="cp-l">We focused on observing how visitors naturally interact with the existing museum experience.</p>
-            <h3>1. User observation: write-ups aren't inviting</h3>
-            <p className="cp-l">We observed visitors at the Eskenazi Museum of Art as they looked at artifacts and paintings. The artwork descriptions weren't inviting enough to draw them in.</p>
+            <h3>1. User observation: Artifact descriptions fail to engage visitors</h3>
+            <p className="cp-l">We observed visitors at the Eskenazi Museum of Art as they explored artifacts and paintings. We noticed that the descriptions often failed to capture their interest or encourage deeper engagement.</p>
             <Grid items={[['Visitors looking at paintings in the museum', observationImg], ['An artwork write-up beside a painting', writeupImg]]} />
             <Img label="Key findings and design recommendations from observation" src={keyFindingsImg} />
-            <h3>2. Staff interviews: visitors shy away from people</h3>
+            <h3>2. Staff interviews: Visitors hesitate to approach museum staff</h3>
             <p className="cp-l">We interviewed museum staff to understand how visitors interact with the exhibits. Two things stood out:</p>
             <Trio items={[
               ['Visitors avoid staff', 'Staff noticed that visitors tend to shy away from interacting with them.'],
               ['Hidden knowledge', "Visitors don't realize how much they could learn by talking to staff."],
             ]} />
             <Grid items={[['Interview with museum staff', interview1Img], ['Interview with museum staff, second shot', interview2Img]]} />
-            <h3>3. Journey map: an experience that ends with a keepsake</h3>
-            <p className="cp-l">Interviews and observations led us to an experimental journey. Visitors get an NFC card on entry and scan it at kiosks next to each painting. An interactive hologram screen delivers an immersive presentation. At the end, they return the card and pick a personalized polaroid or a thematic postcard.</p>
+            <h3>3. Journey map: Extending the experience beyond the museum visit</h3>
+            <p className="cp-l">Interviews and observations informed an experimental visitor journey. Visitors receive an NFC card at the entrance and scan it at kiosks beside each painting to access an immersive presentation on a holographic screen. At the end of their visit, they return the card and choose a personalized Polaroid or themed postcard as a keepsake.</p>
             <Img label="User journey sketch" src={journeySketchImg} />
           </section>
 
@@ -110,7 +110,7 @@ export default function StorykiaPage() {
             <p className="cp-eb">Design</p>
             <h2>The kiosk should highlight the artwork, not compete with it</h2>
             <h3>Initial ideation: what we kept and cut</h3>
-            <p className="cp-l">Our first concepts included a draw-on-screen feature, interactive kits, an adjustable screen or projector, visitor-to-visitor interaction, and a wall mount that doubles as a digital painting.</p>
+            <p className="cp-l">Our initial concepts explored several ways to make the experience interactive, including a draw-on-screen feature, hands-on kits, an adjustable screen or projector, visitor-to-visitor interactions, and a wall-mounted display that doubles as a digital painting.</p>
             <Trio items={[
               ['Cut: too artistic', 'Overly artistic features would pull attention from the artifacts.'],
               ['Cut: portal kiosk', 'Detecting people was technically hard to build.'],
@@ -118,8 +118,8 @@ export default function StorykiaPage() {
             ]} />
             <Grid items={[['Initial ideation sketches', ideation1Img], ['Team sketches of the kiosk form', ideation2Img]]} />
             <h3>Key features: voice plus a way to look closer</h3>
-            <p className="cp-l">We set out to build an experience entirely on voice. After the interviews and observations, we expanded the form: a screen for voice interaction and storytelling, and an interactive device that lets visitors take a closer look at an artifact.</p>
-            <p className="cp-l">We made three iterations of the same idea. They share materials and components, though functions vary.</p>
+            <p className="cp-l">We initially envisioned a voice-only experience. However, interviews and observations led us to expand the concept to include a screen for voice-guided storytelling and an interactive device that lets visitors explore artifacts more closely.</p>
+            <p className="cp-l">We developed three iterations of the concept using shared materials and components, with each version offering different functionality.</p>
             <Img label="Kiosk iterations" src={iterationsImg} maxWidth={560} />
           </section>
 
