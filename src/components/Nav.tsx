@@ -4,7 +4,6 @@ import './Nav.css'
 const resumeHref = `${import.meta.env.BASE_URL}Manvita_Boyini_Resume.pdf`
 const links = [
   { id: 'projects', label: 'Projects' },
-  { id: 'about', label: 'About' },
   { id: 'resume', label: 'Resume', href: resumeHref },
   { id: 'play', label: 'Play' },
   { id: 'philosophy', label: 'Design Philosophy' },
