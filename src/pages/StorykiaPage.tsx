@@ -18,6 +18,7 @@ import feelsLikeImg from '../assets/images/storykia/feels-like.jpg'
 import journeyImg from '../assets/images/storykia/journey.jpg'
 import iteration2Img from '../assets/images/storykia/iteration-2.jpg'
 import additionsImg from '../assets/images/storykia/additions.jpg'
+import InlineLink from '../components/InlineLink'
 import './ClearPathPage.css'
 // Reuses the cp- styles from ClearPathPage.css so all case studies share one layout.
 // Image slots without artwork render as placeholders until real images are added.
@@ -57,14 +58,14 @@ export default function StorykiaPage() {
       </div>
       <header className="cp-hero">
         <span className="cp-chip">Interactive museum kiosk · Graduate coursework</span>
-        <h1>Storykia: a voice-based kiosk that makes museum visits memorable</h1>
+        <h1>Storykia: a voice user interface kiosk for interactive, memorable museum experiences</h1>
         <div className="cp-meta">
           <div><span>Project</span>Team of 3</div>
           <div><span>Timeline</span>6 weeks</div>
           <div><span>Scope</span>Research, physical<br />prototyping</div>
           <div><span>My role</span>UX designer,<br />UX researcher</div>
         </div>
-        <img className="cp-img" src={storykia} alt="Storykia voice-based museum kiosk prototype" width={1194} height={834} style={{ marginTop: 36, borderRadius: 24 }} />
+        <img className="cp-img" src={storykia} alt="Storykia voice user interface (VUI) museum kiosk prototype" width={1194} height={834} style={{ marginTop: 36, borderRadius: 24 }} />
       </header>
       <div className="cp-lay">
         <nav className="cp-toc" aria-label="On this page">
@@ -73,9 +74,9 @@ export default function StorykiaPage() {
         <main className="cp-main">
           <section className="cp-sec" id="overview" style={{ paddingTop: 8 }}>
             <p className="cp-eb">Overview</p>
-            <h2>How might we leave a lasting impression through a voice-based kiosk?</h2>
+            <h2>How might we leave a lasting impression with a conversational, voice-based museum kiosk?</h2>
             <p className="cp-l">Museums offer engaging ways to explore history, civilizations, cultures, and art. But the experience often ends when visitors leave, making it difficult to retain what they've learned.</p>
-            <p className="cp-l">Our goal was to connect the past, present, and future through an interactive kiosk. We chose a voice-based experience to make it more accessible, engaging, and immersive.</p>
+            <p className="cp-l">Our goal was to connect the past, present, and future through an interactive kiosk. We chose a voice user interface (VUI) to make the experience more accessible, engaging, and immersive.</p>
             <div className="cp-call">3 prototype stages in 6 weeks: paper, feels-like, and works-like.</div>
             <Trio items={[
               ['Observe', 'Watched visitors and interviewed staff at a museum of art.'],
@@ -83,7 +84,7 @@ export default function StorykiaPage() {
               ['Test', 'Wizard of Oz simulated a voice-based kiosk in a real museum setting.'],
             ]} />
             <p className="cp-l">This graduate school project focused on developing rapid prototyping skills. We kept the design process simple, prioritizing material selection and quick iteration cycles to create a prototype that looked and worked like the intended product. We began by defining the design problem.</p>
-            <Grid items={[['Kiosk concept: choose your guide', concept1Img], ['Kiosk concept: put on the headphones', concept2Img]]} />
+            <Grid items={[['Storykia voice kiosk concept: choosing a conversational guide', concept1Img], ['Storykia voice kiosk concept: putting on the headphones', concept2Img]]} />
           </section>
 
           <section className="cp-sec" id="research">
@@ -92,7 +93,7 @@ export default function StorykiaPage() {
             <p className="cp-l">We focused on observing how visitors naturally interact with the existing museum experience.</p>
             <h3>1. User observation: Artifact descriptions fail to engage visitors</h3>
             <p className="cp-l">We observed visitors at the Eskenazi Museum of Art as they explored artifacts and paintings. We noticed that the descriptions often failed to capture their interest or encourage deeper engagement.</p>
-            <Grid items={[['Visitors looking at paintings in the museum', observationImg], ['An artwork write-up beside a painting', writeupImg]]} />
+            <Grid items={[['Visitors looking at paintings during museum experience research', observationImg], ['An artwork write-up beside a painting', writeupImg]]} />
             <Img label="Key findings and design recommendations from observation" src={keyFindingsImg} />
             <h3>2. Staff interviews: Visitors hesitate to approach museum staff</h3>
             <p className="cp-l">We interviewed museum staff to understand how visitors interact with the exhibits. Two things stood out:</p>
@@ -168,6 +169,7 @@ export default function StorykiaPage() {
               ['Letting go of perfectionism', "With an architecture background, I wanted every model exact. This project taught me a low-fidelity prototype doesn't have to be perfect. We're testing features, and the process is iterative."],
               ['Spontaneity', "The VUI software we planned to use didn't work out, so we simulated the kiosk with Wizard of Oz instead."],
             ]} />
+            <p className="cp-l" style={{ marginTop: 32 }}>More case studies are on my <InlineLink to="">portfolio homepage</InlineLink>, including <InlineLink to="clearpath">ClearPath</InlineLink>, an accessible AR navigation app.</p>
           </section>
         </main>
       </div>

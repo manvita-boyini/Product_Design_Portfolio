@@ -98,11 +98,11 @@ export const projects: Project[] = [
   {
     slug: 'promisepath',
     category: 'edtech',
-    tag: 'Elearning Platform · Live Project',
+    tag: 'EdTech · E-learning Platform · Live Project',
     title: 'PromisePath',
     role: 'Role: Product Designer, Product Owner',
     description:
-      'PromisePath is an accessible K–12 e-learning platform empowering students experiencing homelessness with academic education and social-emotional learning (SEL) opportunities, regardless of their circumstances.',
+      'PromisePath is an accessible K–12 e-learning platform for inclusive digital learning, empowering students experiencing homelessness with academic education and social-emotional learning (SEL) opportunities, regardless of their circumstances.',
     flip: true,
     ctaLabel: 'Read more',
   },

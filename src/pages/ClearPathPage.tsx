@@ -27,6 +27,7 @@ import notes from '../assets/images/clearpath/f4fecc27.png'
 import toggle from '../assets/images/clearpath/f8fb6995.png'
 import alt from '../assets/images/clearpath/dc1d7e3e.png'
 import testvid from '../assets/images/clearpath/fe588552.mp4'
+import InlineLink from '../components/InlineLink'
 import './ClearPathPage.css'
 
 type Item = [string, string]
@@ -68,14 +69,14 @@ export default function ClearPathPage() {
 
       <header className="cp-hero">
         <span className="cp-chip">Accessibility · Mobile · AR</span>
-        <h1>Navigation designed to make wayfinding more accessible and inclusive</h1>
+        <h1>Accessible navigation experiences that make wayfinding more inclusive for neurodiverse users</h1>
         <div className="cp-meta">
           <div><span>Collaborators</span>Falak Khurmi<br />Prangan Kashyap<br />Shreya Kohli</div>
           <div><span>Timeline</span>6 weeks</div>
           <div><span>Scope</span>Product design<br />User research</div>
           <div><span>My role</span>Concept lead,<br />interaction prototyping</div>
         </div>
-        <Img src={hero} alt="ClearPath accessible AR navigation app cover" style={{ marginTop: 40 }} />
+        <Img src={hero} alt="ClearPath accessible AR navigation app cover, designed for neurodiverse adults" style={{ marginTop: 40 }} />
       </header>
 
       <div className="cp-lay">
@@ -85,8 +86,8 @@ export default function ClearPathPage() {
         <main className="cp-main">
           <section className="cp-sec" id="overview" style={{ paddingTop: 8 }}>
             <p className="cp-eb">Overview</p>
-            <h2>How can navigation apps be more inclusive?</h2>
-            <p className="cp-l">Our goal: design a navigation app for adults with Level 1 ASD that supports independence and lowers anxiety.</p>
+            <h2>How can navigation apps be more inclusive for neurodiverse users?</h2>
+            <p className="cp-l">Our goal: design an accessible, inclusive navigation app for neurodiverse adults with Level 1 ASD that supports independence and lowers anxiety.</p>
             <Trio items={[
               ['Understand', 'Interviews with 4 users and 1 expert, plus papers and documentaries.'],
               ['Concept', 'Three ideas explored. AR navigation won.'],
@@ -107,19 +108,19 @@ export default function ClearPathPage() {
 
           <section className="cp-sec" id="solution">
             <p className="cp-eb">Solution</p>
-            <h2>Introducing ClearPath: an AR guide that helps you navigate town safely.</h2>
+            <h2>Introducing ClearPath: an AR navigation guide that helps you get around town safely.</h2>
             <p className="cp-l">Instead of relying on traditional 2D maps, ClearPath uses augmented reality to provide real-time visual guidance, highlighting important landmarks, street signs, and traffic signals along the way.</p>
-            <p className="cp-l">ClearPath is a mobile navigation app designed to help individuals with ASD navigate unfamiliar environments with greater confidence, independence, and ease.</p>
+            <p className="cp-l">ClearPath is an accessible, sensory-aware mobile navigation app designed to help individuals with ASD navigate unfamiliar environments with greater confidence, independence, and ease.</p>
             <iframe className="cp-video" src="https://www.youtube-nocookie.com/embed/OuEwRlwlB58" title="ClearPath product walkthrough" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen loading="lazy" />
             <div className="cp-g" style={{ gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', marginTop: 28 }}>
-              <Img src={home} alt="ClearPath home screen" phone /><Img src={arGif} alt="AR navigation view" phone /><Img src={notes} alt="Trip notes screen" phone />
+              <Img src={home} alt="ClearPath home screen" phone /><Img src={arGif} alt="ClearPath augmented reality (AR) navigation view with real-time visual guidance" phone /><Img src={notes} alt="ClearPath trip notes screen" phone />
             </div>
           </section>
 
           <section className="cp-sec" id="flows">
             <p className="cp-eb">Core flows</p>
-            <h2>Four flows that build confidence before, during, and after a trip.</h2>
-            <Img src={themes} alt="Three themes of the final design" style={{ margin: '12px 0' }} />
+            <h2>Four sensory-aware flows that build confidence before, during, and after a trip.</h2>
+            <Img src={themes} alt="Three color themes of the final ClearPath design" style={{ margin: '12px 0' }} />
             <div className="cp-g" style={{ gridTemplateColumns: 'repeat(2,minmax(0,260px))', justifyContent: 'space-between', gap: '40px 20px' }}>
               {([
                 [onb, 'Personalize', 'Customize sensory settings and share locations with trusted peers. A simple, minimal interface helps reduce visual clutter and prevent sensory overload.'],
@@ -127,7 +128,7 @@ export default function ClearPathPage() {
                 [arGif, 'Navigate in AR', 'Choose routes based on footfall. Follow real-time AR guidance and access saved notes for a more familiar and comfortable journey.'],
                 [notes, 'Capture moments', 'Save trip notes as text, photos, or audio to remember familiar landmarks and make future journeys easier.'],
               ] as const).map(([ph, h, p]) => (
-                <div className="cp-fl" key={h}><Img src={ph} alt={h} phone /><h4>{h}</h4><p>{p}</p></div>
+                <div className="cp-fl" key={h}><Img src={ph} alt={`ClearPath ${h.toLowerCase()} screen`} phone /><h4>{h}</h4><p>{p}</p></div>
               ))}
             </div>
           </section>
@@ -192,7 +193,7 @@ export default function ClearPathPage() {
             <h2>Users tried it, and told us what to fix.</h2>
             <p className="cp-l">First-time users tested the prototype. We acted on two pieces of feedback.</p>
             <div className="cp-g" style={{ gridTemplateColumns: 'repeat(2,minmax(0,260px))', justifyContent: 'space-between', gap: '40px 20px' }}>
-              <div className="cp-fl"><Img src={alt} alt="Alternate routes screen" phone /><h4>Insight 1: users want options.</h4><p>We added alternate routes so users can choose how to reach a destination.</p></div>
+              <div className="cp-fl"><Img src={alt} alt="ClearPath alternate routes screen" phone /><h4>Insight 1: users want options.</h4><p>We added alternate routes so users can choose how to reach a destination.</p></div>
               <div className="cp-fl"><Img src={toggle} alt="ClearPath toggle view screen that defocuses surrounding buildings" phone /><h4>Insight 2: buildings are distracting.</h4><p>A toggle view defocuses surroundings with monotone overlays, so users can focus on the task at hand.</p></div>
             </div>
             <h3>Watch users try it for the first time.</h3>
@@ -219,6 +220,7 @@ export default function ClearPathPage() {
               ['Audio-first fallback', 'Where camera-based AR is unsafe, use guided audio with environmental analysis.'],
               ['More filters', 'Include disabilities commonly diagnosed alongside autism.'],
             ]} />
+            <p className="cp-l" style={{ marginTop: 32 }}>More case studies are on my <InlineLink to="">portfolio homepage</InlineLink>, including <InlineLink to="storykia">Storykia</InlineLink>, a voice-based museum kiosk with accessibility settings.</p>
           </section>
         </main>
       </div>

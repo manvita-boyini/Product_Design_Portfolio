@@ -13,6 +13,7 @@ import flagged from '../assets/images/slackai/flagged.png'
 import chat from '../assets/images/slackai/chat.png'
 import summaries from '../assets/images/slackai/summaries.png'
 import transparency from '../assets/images/slackai/transparency.png'
+import InlineLink from '../components/InlineLink'
 import './ClearPathPage.css'
 // Reuses the cp- styles from ClearPathPage.css so all case studies share one layout.
 type Item = [string, string]
@@ -50,14 +51,14 @@ export default function SlackAiPage() {
       </div>
       <header className="cp-hero">
         <span className="cp-chip">Sponsored by Salesforce · AI · Speculative design</span>
-        <h1>Designing privacy and trust into Slack AI for students</h1>
+        <h1>Designing responsible, trustworthy AI: privacy and transparency in Slack AI for students</h1>
         <div className="cp-meta">
           <div><span>Team</span>8-person team</div>
           <div><span>Timeline</span>6 weeks</div>
           <div><span>Sponsor</span>Salesforce</div>
           <div><span>My role</span>UX designer,<br />UX researcher</div>
         </div>
-        <video className="cp-video" src={slackAi} aria-label="Slack AI privacy concepts" autoPlay muted loop playsInline preload="metadata" style={{ marginTop: 36, borderRadius: 0 }} />
+        <video className="cp-video" src={slackAi} aria-label="Safety in Slack AI: privacy and AI transparency concepts for students" autoPlay muted loop playsInline preload="metadata" style={{ marginTop: 36, borderRadius: 0 }} />
       </header>
       <div className="cp-lay">
         <nav className="cp-toc" aria-label="On this page">
@@ -66,9 +67,9 @@ export default function SlackAiPage() {
         <main className="cp-main">
           <section className="cp-sec" id="overview" style={{ paddingTop: 8 }}>
             <p className="cp-eb">Overview</p>
-            <h2>How can Slack AI prioritize trust, privacy, and control for students?</h2>
+            <h2>How can Slack AI prioritize trust, data privacy, and control for students?</h2>
             <p className="cp-l">Schools are rapidly adopting AI tools, but students often lack clarity on how their personal data is collected, stored, and used. Many institutions also lack clear guidelines for responsible AI use.</p>
-            <p className="cp-l">Using Salesforce's principles of safety, transparency, and relevance, we explored potential privacy risks through speculative design and developed concepts that give students greater visibility and control over their data.</p>
+            <p className="cp-l">Using Salesforce's principles of safety, transparency, and relevance, we explored potential privacy risks through speculative design and developed human-centered concepts that give students greater visibility and control over their data.</p>
             <div className="cp-call">Impact: Selected for presentation to Salesforce as a reference for future exploration, receiving positive feedback from design leadership for its forward-thinking approach.</div>
             <h3>Why Slack?</h3>
             <Trio items={[
@@ -120,19 +121,19 @@ export default function SlackAiPage() {
           </section>
           <section className="cp-sec" id="concepts">
             <p className="cp-eb">Final concepts</p>
-            <h2>Three design concepts that help students understand and manage their data</h2>
+            <h2>Three human-centered AI design concepts that help students understand and manage their data</h2>
             <h3>Concept 1: In-line privacy alerts</h3>
             <p className="cp-l">Gently flags messages that may contain personal or sensitive information, like health details or identifiers, before they're shared. It supports Salesforce's Responsible AI principles without interrupting the conversation.</p>
             <p className="cp-l">Students create their own alerts by setting keyword triggers for their projects. Since they set them up, they're more likely to engage.</p>
             <div className="cp-g" style={{ gridTemplateColumns: '1fr', gap: 32 }}>
-              <Img src={alert1} alt="Privacy alert shown above the message composer" />
+              <Img src={alert1} alt="Data privacy alert shown above the Slack message composer" />
               <Img src={alert2} alt="Menu for enabling alerts and creating custom alerts" />
             </div>
             <h3>Concept 2: Transparency in AI's bias moderation</h3>
             <p className="cp-l">AI can miss context, cultural nuances, and variations in language, leading it to flag content that isn't actually sensitive. This concept shows students why something was flagged, helping them understand AI decisions and build trust through Salesforce's Transparent AI principle.</p>
             <More><b>Example:</b> A discussion about the history of U.S. colonialism might be flagged as sensitive. Students can see why the AI flagged it and better understand its reasoning.</More>
             <div className="cp-g" style={{ gridTemplateColumns: '1fr', gap: 32 }}>
-              <Img src={flagged} alt="Dialog explaining why a message was flagged" />
+              <Img src={flagged} alt="AI transparency dialog explaining why a message was flagged" />
               <Img src={report} alt="Dialog for reporting a wrong flag" />
             </div>
             <h3>Concept 3: Misinterpretation</h3>
@@ -167,6 +168,7 @@ export default function SlackAiPage() {
               ['Make tone flexible', 'Preset tones may feel too rigid. Users might avoid “professional” to keep flexibility, and presets can miss group nuance.'],
               ['Add the educator view', 'Instructors using AI to monitor progress could affect grades, so transparency with students is essential.'],
             ]} />
+            <p className="cp-l" style={{ marginTop: 32 }}>More case studies are on my <InlineLink to="">portfolio homepage</InlineLink>, including <InlineLink to="ai-marketing-tool">BrewContent</InlineLink>, a generative AI workspace for creators.</p>
           </section>
         </main>
       </div>

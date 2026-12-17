@@ -25,25 +25,25 @@ export const pages: Record<string, PageSeo> = {
   home: {
     title: 'Manvita Boyini | Product Designer, UX, Accessibility & AI',
     description:
-      'Portfolio of Manvita Boyini, a Product Designer in Houston. Case studies in accessibility, responsible AI, EdTech, voice interfaces and AI-powered products.',
+      'Portfolio of Manvita Boyini, a Product Designer in Houston. Case studies in accessibility, responsible AI, K–12 EdTech, voice interfaces and AI-powered products.',
     path: '',
     image: 'og/home.jpg',
     imageAlt: 'Portrait of Manvita Boyini, Product Designer',
     type: 'website',
   },
   clearpath: {
-    title: 'ClearPath: Accessible AR Navigation App Case Study | Manvita Boyini',
+    title: 'ClearPath: Accessible AR Navigation for Neurodiverse Users | Manvita Boyini',
     description:
-      'UX case study of ClearPath, an AR navigation app for adults with Level 1 autism. Inclusive wayfinding designed for independence and lower anxiety.',
+      'Inclusive design case study of ClearPath, a sensory-aware AR navigation app for neurodiverse adults with Level 1 autism, built for independence and lower anxiety.',
     path: 'projects/clearpath/',
     image: 'og/clearpath.jpg',
-    imageAlt: 'ClearPath accessible AR navigation app screens',
+    imageAlt: 'ClearPath accessible AR navigation app screens for neurodiverse users',
     type: 'article',
   },
   'safety-in-slack-ai': {
-    title: 'Safety in Slack AI: Privacy and Trust Design Case Study | Manvita Boyini',
+    title: 'Safety in Slack AI: Responsible AI, Transparency & Data Privacy | Manvita Boyini',
     description:
-      'Speculative design case study, sponsored by Salesforce, on privacy, transparency and user control in Slack AI for students.',
+      'Salesforce-sponsored case study on responsible, human-centered AI: speculative concepts for AI transparency, data privacy and user control in Slack AI for students.',
     path: 'projects/safety-in-slack-ai/',
     image: 'og/safety-in-slack-ai.jpg',
     imageAlt: 'Safety in Slack AI privacy alert concepts for students',
@@ -77,12 +77,12 @@ export const pages: Record<string, PageSeo> = {
     type: 'article',
   },
   storykia: {
-    title: 'Storykia: Voice User Interface (VUI) Museum Kiosk Case Study | Manvita Boyini',
+    title: 'Storykia: Voice UI & Conversational Museum Kiosk Case Study | Manvita Boyini',
     description:
-      'Case study of Storykia, a voice-activated museum kiosk that combines a holographic display with voice interaction for a memorable art museum visit.',
+      'Voice user interface (VUI) case study of Storykia, an interactive museum kiosk that combines conversational voice interaction with a holographic display, prototyped in three stages.',
     path: 'projects/storykia/',
     image: 'og/storykia.jpg',
-    imageAlt: 'Storykia voice-based museum kiosk prototype',
+    imageAlt: 'Storykia voice user interface (VUI) museum kiosk prototype',
     type: 'article',
   },
 }
