@@ -1,10 +1,10 @@
 .tabs { display: flex; gap: 4px; overflow-x: auto; padding: 8px 0 0; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
 .tab {
-  cursor: pointer; background: #C9DDEE; border: 0;
+  cursor: pointer; background: #EFEAF8; border: 0;
   border-radius: 10px 10px 0 0; padding: 10px 20px;
   font: inherit; font-size: 14px; color: var(--mute); white-space: nowrap;
   transition: background .15s, color .15s;
 }
-.tab:hover { background: #BCD3E8; }
-.tab.on { background: #7A2A5A; color: #fff; font-weight: 600; }
+.tab:hover { background: #DBF48C; }
+.tab.on { background: #D98CF4; color: #1F2A5C; font-weight: 600; }
 .tab:focus-visible { outline: 2px solid var(--burg); outline-offset: 2px; }

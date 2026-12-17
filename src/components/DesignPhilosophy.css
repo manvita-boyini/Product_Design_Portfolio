@@ -10,7 +10,7 @@
 .point .n { font-size: 12px; color: var(--mute); margin-bottom: 6px; }
 .point p { font-size: 14px; }
 .point:nth-child(1) { background: var(--burg); }
-.point:nth-child(2) { background: var(--sky); }
+.point:nth-child(2) { background: var(--green); }
 .point:nth-child(3) { background: #fff; }
 .point:nth-child(1) h3, .point:nth-child(1) p, .point:nth-child(1) .n { color: var(--sky); }
 .point:nth-child(n+2) h3, .point:nth-child(n+2) p, .point:nth-child(n+2) .n { color: var(--ink); }
