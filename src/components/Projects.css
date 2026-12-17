@@ -8,3 +8,21 @@
 .tab:hover { background: #DBF48C; }
 .tab.on { background: #D98CF4; color: #1F2A5C; font-weight: 600; }
 .tab:focus-visible { outline: 2px solid var(--burg); outline-offset: 2px; }
+
+/* Fit the section in one viewport */
+.projects { padding-top: 40px; padding-bottom: 40px; }
+.projects .tabs { margin-bottom: 0; }
+.panel.multi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.panel.multi .project, .panel.multi .project.flip { grid-template-columns: 1fr; gap: 16px; padding: 24px 0 0; border-top: 0; align-items: start; }
+.panel.multi .project.flip .meta { order: 0; }
+.panel.multi .shot { max-height: 34vh; }
+.panel.multi .meta p { font-size: 14px; }
+.panel:not(.multi) .project { padding: 24px 0; }
+.panel:not(.multi) .shot { max-height: 58vh; }
+@media (max-width: 900px) {
+  .panel.multi { grid-template-columns: 1fr; }
+}
+
+/* Two-up cards: image on top, text and button below */
+.panel.multi .project .shot, .panel.multi .project .ph { order: -1; width: 100%; }
+.panel.multi .project .meta { order: 0; }

@@ -18,3 +18,22 @@
 @media (max-width: 760px) {
   .points { grid-template-columns: 1fr; }
 }
+
+.philo-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.philo-grid .video { margin: 0; }
+.philo-text { text-align: left; }
+.philo-text .intro { font-size: 16px; margin-bottom: 20px; }
+.philo-text .points { grid-template-columns: 1fr; gap: 12px; margin-bottom: 0; }
+.philo-text .point { padding: 14px 18px; text-align: left; }
+.philo-text .point h3 { margin: 0 0 4px; font-size: 16px; }
+.philo-text .point p { font-size: 13px; margin: 0; }
+@media (max-width: 900px) {
+  .philo-grid { grid-template-columns: 1fr; }
+}
+
+.philo-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.philo-grid .video { order: 2; }
+.philo-grid .philo-text { order: 1; }
+@media (max-width: 900px) {
+  .philo-grid { grid-template-columns: 1fr; }
+}

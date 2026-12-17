@@ -20,8 +20,9 @@ export default function Projects() {
     tabRefs.current[categories[next].id]?.focus()
   }
 
+  const visible = projects.filter((p) => p.category === active)
   return (
-    <section id="projects">
+    <section id="projects" className="projects">
       <div className="label">01 — Projects</div>
       <div className="tabs" role="tablist" aria-label="Project categories" onKeyDown={onKeyDown}>
         {categories.map((c) => (
@@ -40,12 +41,10 @@ export default function Projects() {
           </button>
         ))}
       </div>
-      <div id="project-panel" role="tabpanel" aria-labelledby={`tab-${active}`}>
-        {projects
-          .filter((p) => p.category === active)
-          .map((p) => (
-            <ProjectCard key={p.slug} project={p} />
-          ))}
+      <div id="project-panel" className="panel multi" role="tabpanel" aria-labelledby={`tab-${active}`}>
+        {visible.map((p) => (
+          <ProjectCard key={p.slug} project={p} />
+        ))}
       </div>
     </section>
   )
