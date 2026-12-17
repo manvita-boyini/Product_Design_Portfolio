@@ -45,11 +45,3 @@ main:not(.cp-main) > section.hero { min-height: calc(100vh - 62px); min-height: 
 /* Snap the first screen to the very top so the nav stays visible with the hero */
 html:has(main:not(.cp-main)) nav { scroll-snap-align: start; }
 main:not(.cp-main) > section.hero { scroll-snap-align: none; }
-
-/* Project pages: each case-study section snaps into view */
-@media (prefers-reduced-motion: no-preference) {
-  html:has(.cp-main) { scroll-snap-type: y mandatory; }
-  .cp-main > .cp-sec { scroll-snap-align: start; }
-  html:has(.cp-main) .cp-top { scroll-snap-align: start; }
-  html:has(.cp-main) footer { scroll-snap-align: end; }
-}
