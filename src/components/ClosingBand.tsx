@@ -1,5 +1,4 @@
 import { links } from '../data/links'
-import Button from './Button'
 import './ClosingBand.css'
 
 const social: { label: string; href: string }[] = [
@@ -12,7 +11,6 @@ export default function ClosingBand() {
   return (
     <div className="closing">
       <h2>Like what you’re seeing? There’s more where that came from.</h2>
-      <Button href={links.designLab}>See more in Design Lab</Button>
       <div className="links">
         {social.map((s) =>
           s.href ? (
