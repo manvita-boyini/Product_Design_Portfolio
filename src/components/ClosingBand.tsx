@@ -10,7 +10,7 @@ const social: { label: string; href: string }[] = [
 export default function ClosingBand() {
   return (
     <div className="closing">
-      <h2>Like what you’re seeing? There’s more where that came from.</h2>
+      <h2>Good design starts with curiosity. Let’s see what we can create together.</h2>
       <div className="links">
         {social.map((s) =>
           s.href ? (
