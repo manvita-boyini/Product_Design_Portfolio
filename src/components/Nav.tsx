@@ -15,6 +15,9 @@ export default function Nav() {
         {links.map((l) => (
           <li key={l.id}><a href={`#${l.id}`} onClick={go(l.id)}>{l.label}</a></li>
         ))}
+        <li>
+          <a href={`${import.meta.env.BASE_URL}Manvita_Boyini_Resume.pdf`} target="_blank" rel="noopener noreferrer">Resume</a>
+        </li>
       </ul>
     </nav>
   )
