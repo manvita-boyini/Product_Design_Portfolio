@@ -31,6 +31,8 @@ p { color: var(--mute); max-width: 620px; }
 
 @media (max-width: 760px) {
   section { padding: 52px 0; }
+  /* Mobile: sections size to their content instead of filling the screen */
+  main:not(.cp-main) > section:not(.hero) { min-height: 0; }
 }
 
 /* Homepage snap scroll: each section snaps into view */
