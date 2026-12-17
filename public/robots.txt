@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manvita-boyini.github.io/Product_Design_Portfolio/sitemap.xml
