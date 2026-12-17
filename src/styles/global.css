@@ -34,7 +34,7 @@ p { color: var(--mute); max-width: 620px; }
 }
 
 /* Homepage snap scroll: each section snaps into view */
-@media (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) and (min-width: 761px) {
   html:has(main:not(.cp-main)) { scroll-snap-type: y mandatory; }
   main:not(.cp-main) > section { scroll-snap-align: start; scroll-snap-stop: normal; }
   html:has(main:not(.cp-main)) footer { scroll-snap-align: end; }
@@ -43,5 +43,7 @@ p { color: var(--mute); max-width: 620px; }
 /* Hero shares the first viewport with the nav (overrides the generic 100svh section height) */
 main:not(.cp-main) > section.hero { min-height: calc(100vh - 62px); min-height: calc(100svh - 62px); }
 /* Snap the first screen to the very top so the nav stays visible with the hero */
-html:has(main:not(.cp-main)) nav { scroll-snap-align: start; }
+@media (min-width: 761px) {
+  html:has(main:not(.cp-main)) nav { scroll-snap-align: start; }
+}
 main:not(.cp-main) > section.hero { scroll-snap-align: none; }
