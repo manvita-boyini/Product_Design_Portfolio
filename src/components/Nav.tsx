@@ -5,6 +5,7 @@ const links = [
   { id: 'projects', label: 'Projects' },
   { id: 'about', label: 'About' },
   { id: 'philosophy', label: 'Design Philosophy' },
+  { id: 'play', label: 'Play' },
 ]
 export default function Nav() {
   const go = (id: string) => (e: MouseEvent) => { e.preventDefault(); scrollToSection(id) }

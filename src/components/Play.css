@@ -1,0 +1,5 @@
+.play .intro { font-size: 18px; color: var(--ink); max-width: none; }
+.gallery { display: flex; gap: 0; width: 100vw; margin: 24px 0 32px calc(50% - 50vw); overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.photo { flex: 0 0 auto; height: 80vh; width: auto; display: block; border-radius: 0; scroll-snap-align: start; }
+.photo.placeholder { width: 60vh; background: var(--surface); border: 0; }
+body { overflow-x: clip; }

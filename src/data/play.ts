@@ -1,0 +1,27 @@
+// Photos live in public/photography/. Add an entry to show another one.
+export const play = {
+  intro: 'Outside of design, I take photos as a hobby. Here are some of my favorites.',
+  photos: [
+    { file: 'photo-1.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-10-2.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-10.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-10a.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-11.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-15.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-19.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-1a.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-20.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-20a.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-21-2.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-21.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-3-ajpg.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-3.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-31.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-32.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-41.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-54.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-7.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-8.jpg', alt: 'Photograph by Manvita' },
+    { file: 'photo-9.jpg', alt: 'Photograph by Manvita' },
+  ] as { file: string; alt: string }[],
+}

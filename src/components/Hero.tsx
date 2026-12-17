@@ -66,7 +66,6 @@ export default function Hero() {
           <h1>Manvita Boyini is a Product Designer creating accessible, safe and trustworthy AI and EdTech experiences</h1>
           <div className="cta">
             <Button href="#projects">View projects</Button>
-            <Button href="#philosophy">Design philosophy</Button>
           </div>
         </div>
       </div>

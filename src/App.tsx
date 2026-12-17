@@ -4,6 +4,7 @@ import Nav from './components/Nav'
 import Hero from './components/Hero'
 import Projects from './components/Projects'
 import DesignPhilosophy from './components/DesignPhilosophy'
+import Play from './components/Play'
 import ClosingBand from './components/ClosingBand'
 import Footer from './components/Footer'
 import ClearPathPage from './pages/ClearPathPage'
@@ -43,6 +44,7 @@ export default function App() {
         <Hero />
         <Projects />
         <DesignPhilosophy />
+        <Play />
         <ClosingBand />
       </main>
       <Footer />
