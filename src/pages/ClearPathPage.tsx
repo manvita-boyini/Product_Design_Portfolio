@@ -1,4 +1,5 @@
 import type { CSSProperties, MouseEvent, ReactNode } from 'react'
+import { base, goHome } from '../route'
 import hero from '../assets/images/clearpath/42f32fd5.png'
 import problem from '../assets/images/clearpath/432bb374.png'
 import process from '../assets/images/clearpath/18556fb1.png'
@@ -51,8 +52,7 @@ const More = ({ children }: { children: ReactNode }) => (
 export default function ClearPathPage() {
   const toHome = (e: MouseEvent) => {
     e.preventDefault()
-    window.location.hash = '#projects'
-    setTimeout(() => document.getElementById('projects')?.scrollIntoView(), 50)
+    goHome()
   }
   const jump = (id: string) => (e: MouseEvent) => {
     e.preventDefault()
@@ -62,7 +62,7 @@ export default function ClearPathPage() {
   return (
     <div className="cp-pg">
       <div className="cp-top">
-        <span><a href="#projects" onClick={toHome}>Projects</a> / <b>ClearPath</b></span>
+        <span><a href={`${base}#projects`} onClick={toHome}>Projects</a> / <b>ClearPath</b></span>
         <span>Manvita Boyini</span>
       </div>
 
@@ -75,7 +75,7 @@ export default function ClearPathPage() {
           <div><span>Scope</span>Product design<br />User research</div>
           <div><span>My role</span>Concept lead,<br />interaction prototyping</div>
         </div>
-        <Img src={hero} alt="ClearPath Navigation App cover" style={{ marginTop: 40 }} />
+        <Img src={hero} alt="ClearPath accessible AR navigation app cover" style={{ marginTop: 40 }} />
       </header>
 
       <div className="cp-lay">
@@ -94,7 +94,7 @@ export default function ClearPathPage() {
             ]} />
             <h3>Problem: maps assume everyone reads space the same way.</h3>
             <p className="cp-l">Traditional 2D maps can be difficult to understand, especially for people who struggle with spatial awareness. Unexpected route changes and missed turns can also create stress and anxiety, making independent navigation challenging.</p>
-            <Img src={problem} alt="Problem statement" style={{ margin: '12px 0' }} />
+            <Img src={problem} alt="ClearPath problem statement: maps assume everyone reads space the same way" style={{ margin: '12px 0' }} />
             <More>ASD prevalence in the US has risen 178% since 2000. Individuals on the spectrum need a reliable, accessible way to navigate, but traditional apps fail to accommodate their needs, which hampers mobility and independence.</More>
             <h3>Opportunity: independence and consistency.</h3>
             <p className="cp-l">Two core values from our research shaped every decision.</p>
@@ -138,12 +138,12 @@ export default function ClearPathPage() {
             <p className="cp-l">We focused on individuals with Level 1 ASD who navigate independently but may face learning challenges. We explored their daily travel experiences, navigation tools, and strategies they use to find their way.</p>
             <Img src={process} alt="Double Diamond design process" style={{ margin: '28px 0' }} />
             <div className="cp-g" style={{ gridTemplateColumns: 'repeat(3,minmax(0,1fr))' }}>
-              <Img src={int1a} alt="Interview with a user" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
-              <Img src={int1b} alt="Interview with a user" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
-              <Img src={int1c} alt="Interview with a user" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
-              <Img src={int1d} alt="Interview with a user" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
-              <Img src={int2} alt="Interview with a user" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
-              <Img src={int3} alt="Interview with a user" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
+              <Img src={int1a} alt="User interview during ClearPath research" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
+              <Img src={int1b} alt="User interview during ClearPath research" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
+              <Img src={int1c} alt="User interview during ClearPath research" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
+              <Img src={int1d} alt="User interview during ClearPath research" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
+              <Img src={int2} alt="User interview during ClearPath research" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
+              <Img src={int3} alt="User interview during ClearPath research" style={{ aspectRatio: '16 / 10', objectFit: 'cover' }} />
             </div>
             <h3>An affinity map turned research into themes.</h3>
             <p className="cp-l">Built from primary research (users and an expert) and secondary research (papers and documentaries).</p>
@@ -183,8 +183,8 @@ export default function ClearPathPage() {
               ['4.5:1+ contrast', 'Color sensitivity can trigger anxiety, so all text meets this ratio.'],
               ['Glassmorphism', 'A light, soft style during navigation reduces visual strain.'],
             ]} />
-            <Img src={palette} alt="Color palette and type" style={{ margin: '28px 0' }} />
-            <Img src={ui} alt="Design principles" style={{ margin: '28px 0' }} />
+            <Img src={palette} alt="ClearPath color palette and typography" style={{ margin: '28px 0' }} />
+            <Img src={ui} alt="ClearPath design principles" style={{ margin: '28px 0' }} />
           </section>
 
           <section className="cp-sec" id="testing">
@@ -193,7 +193,7 @@ export default function ClearPathPage() {
             <p className="cp-l">First-time users tested the prototype. We acted on two pieces of feedback.</p>
             <div className="cp-g" style={{ gridTemplateColumns: 'repeat(2,minmax(0,260px))', justifyContent: 'space-between', gap: '40px 20px' }}>
               <div className="cp-fl"><Img src={alt} alt="Alternate routes screen" phone /><h4>Insight 1: users want options.</h4><p>We added alternate routes so users can choose how to reach a destination.</p></div>
-              <div className="cp-fl"><Img src={toggle} alt="Toggle view screen" phone /><h4>Insight 2: buildings are distracting.</h4><p>A toggle view defocuses surroundings with monotone overlays, so users can focus on the task at hand.</p></div>
+              <div className="cp-fl"><Img src={toggle} alt="ClearPath toggle view screen that defocuses surrounding buildings" phone /><h4>Insight 2: buildings are distracting.</h4><p>A toggle view defocuses surroundings with monotone overlays, so users can focus on the task at hand.</p></div>
             </div>
             <h3>Watch users try it for the first time.</h3>
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 32, marginTop: 28 }}>

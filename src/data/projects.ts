@@ -49,9 +49,9 @@ export const projects: Project[] = [
     role: 'Role: UX Designer, UX Researcher',
     description:
       'A navigation app that helps individuals with autism and learning disabilities travel safely through town. Coursework project from my second semester of grad school.',
-    image: { src: clearpath, alt: 'ClearPath navigation app demo', width: 1920, height: 1080 },
+    image: { src: clearpath, alt: 'ClearPath accessible AR navigation app demo', width: 1920, height: 1080 },
     ctaLabel: 'Read more',
-    href: '#/projects/clearpath',
+    href: `${import.meta.env.BASE_URL}projects/clearpath/`,
   },
   {
     slug: 'safety-in-slack-ai',
@@ -61,9 +61,9 @@ export const projects: Project[] = [
     role: 'Role: UX Designer, UX Researcher',
     description:
       'Speculative design exploring privacy challenges in Slack AI for students, an important but overlooked user group, with privacy-conscious, trustworthy solutions.',
-    image: { src: slackAi, alt: 'Safety in Slack AI demo', width: 1920, height: 1080 },
+    image: { src: slackAi, alt: 'Safety in Slack AI privacy and trust concepts for students', width: 1920, height: 1080 },
     ctaLabel: 'Read more',
-    href: '#/projects/safety-in-slack-ai',
+    href: `${import.meta.env.BASE_URL}projects/safety-in-slack-ai/`,
   },
   {
     slug: 'ai-marketing-tool',
@@ -75,13 +75,13 @@ export const projects: Project[] = [
       'A creator-first AI platform that lets Gen Z users generate images, video and text for social and marketing posts in one unified workflow.',
     image: {
       src: aiMarketingTool,
-      alt: 'AI marketing tool demo',
+      alt: 'BrewContent generative AI marketing workspace demo',
       width: 1920,
       height: 1080,
     },
     flip: true,
     ctaLabel: 'Read more',
-    href: '#/projects/ai-marketing-tool',
+    href: `${import.meta.env.BASE_URL}projects/ai-marketing-tool/`,
   },
   {
     slug: 'scribble-pet',
@@ -91,9 +91,9 @@ export const projects: Project[] = [
     role: 'Role: UX Designer, UX Researcher',
     description:
       'An interactive game that helps artists learn a Wacom tablet, building muscle memory so the move into digital art feels less awkward.',
-    image: { src: scribblePet, alt: 'Scribble Pet game demo', width: 1920, height: 1080 },
+    image: { src: scribblePet, alt: 'Scribble Pet educational drawing game demo', width: 1920, height: 1080 },
     ctaLabel: 'Read more',
-    href: '#/projects/scribble-pet',
+    href: `${import.meta.env.BASE_URL}projects/scribble-pet/`,
   },
   {
     slug: 'promisepath',
@@ -114,9 +114,9 @@ export const projects: Project[] = [
     role: 'Role: UX Designer, UX Researcher',
     description:
       'A mobile app that helps users ease their body and mind for bedtime with calming melodies, guided meditations and exercises. An individual case study done before grad school.',
-    image: { src: sleepy, alt: 'Sleepy app demo', width: 1920, height: 1080 },
+    image: { src: sleepy, alt: 'Sleepy sleep and wellness app demo', width: 1920, height: 1080 },
     ctaLabel: 'Read more',
-    href: '#/projects/sleepy',
+    href: `${import.meta.env.BASE_URL}projects/sleepy/`,
   },
   {
     slug: 'storykia',
@@ -126,9 +126,9 @@ export const projects: Project[] = [
     role: 'Role: UX Designer, UX Researcher',
     description:
       'An interactive kiosk for an art museum that blends holographic and voice-activated design into an immersive experience. Coursework project from my first semester of grad school.',
-    image: { src: storykia, alt: 'Storykia kiosk demo', width: 1194, height: 834 },
+    image: { src: storykia, alt: 'Storykia voice-based museum kiosk demo', width: 1194, height: 834 },
     ctaLabel: 'Read more',
-    href: '#/projects/storykia',
+    href: `${import.meta.env.BASE_URL}projects/storykia/`,
   },
   {
     slug: 'makey-makey-interactive-clothing',

@@ -1,4 +1,5 @@
 import type { MouseEvent } from 'react'
+import { base, goHome } from '../route'
 import storykia from '../assets/images/storykia.gif'
 import concept1Img from '../assets/images/storykia/concept-1.gif'
 import concept2Img from '../assets/images/storykia/concept-2.gif'
@@ -42,8 +43,7 @@ const Trio = ({ items }: { items: Item[] }) => (
 export default function StorykiaPage() {
   const toHome = (e: MouseEvent) => {
     e.preventDefault()
-    window.location.hash = '#projects'
-    setTimeout(() => document.getElementById('projects')?.scrollIntoView(), 50)
+    goHome()
   }
   const jump = (id: string) => (e: MouseEvent) => {
     e.preventDefault()
@@ -52,7 +52,7 @@ export default function StorykiaPage() {
   return (
     <div className="cp-pg">
       <div className="cp-top">
-        <span><a href="#projects" onClick={toHome}>Projects</a> / <b>VUI Museum Kiosk</b></span>
+        <span><a href={`${base}#projects`} onClick={toHome}>Projects</a> / <b>VUI Museum Kiosk</b></span>
         <span>Manvita Boyini</span>
       </div>
       <header className="cp-hero">
@@ -64,7 +64,7 @@ export default function StorykiaPage() {
           <div><span>Scope</span>Research, physical<br />prototyping</div>
           <div><span>My role</span>UX designer,<br />UX researcher</div>
         </div>
-        <img className="cp-img" src={storykia} alt="Storykia kiosk demo" width={1194} height={834} style={{ marginTop: 36, borderRadius: 24 }} />
+        <img className="cp-img" src={storykia} alt="Storykia voice-based museum kiosk prototype" width={1194} height={834} style={{ marginTop: 36, borderRadius: 24 }} />
       </header>
       <div className="cp-lay">
         <nav className="cp-toc" aria-label="On this page">

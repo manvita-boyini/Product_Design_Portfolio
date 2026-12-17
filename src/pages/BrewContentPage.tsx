@@ -1,4 +1,5 @@
 import type { CSSProperties, MouseEvent, ReactNode } from 'react'
+import { base, goHome } from '../route'
 import cover from '../assets/images/cloud2.mp4'
 import problem from '../assets/images/brewcontent/fe0c0bdd.png'
 import kpi from '../assets/images/brewcontent/78e8ec02.png'
@@ -31,8 +32,7 @@ const More = ({ children }: { children: ReactNode }) => (
 export default function BrewContentPage() {
   const toHome = (e: MouseEvent) => {
     e.preventDefault()
-    window.location.hash = '#projects'
-    setTimeout(() => document.getElementById('projects')?.scrollIntoView(), 50)
+    goHome()
   }
   const jump = (id: string) => (e: MouseEvent) => {
     e.preventDefault()
@@ -41,7 +41,7 @@ export default function BrewContentPage() {
   return (
     <div className="cp-pg bc">
       <div className="cp-top">
-        <span><a href="#projects" onClick={toHome}>Projects</a> / <b>AI Marketing Tool</b></span>
+        <span><a href={`${base}#projects`} onClick={toHome}>Projects</a> / <b>AI Marketing Tool</b></span>
         <span>Manvita Boyini</span>
       </div>
       <header className="cp-hero">
@@ -88,7 +88,7 @@ export default function BrewContentPage() {
               ['Late surprises', "Creators can't see how a post looks until the end, so fixes are costly."],
             ]} />
             <More>Switching between disconnected tools slows creators down, disrupts their workflow, and makes it harder to produce quality content consistently. For frequent and emerging creators alike, these inefficiencies can lead to frustration, burnout, and difficulty getting started.</More>
-            <Img src={problem} alt="Problem statement" style={{ marginTop: 20 }} />
+            <Img src={problem} alt="BrewContent problem statement: creators juggle disconnected tools" style={{ marginTop: 20 }} />
           </section>
 
           <section className="cp-sec" id="solution">
@@ -125,7 +125,7 @@ export default function BrewContentPage() {
             <p className="cp-eb">Wireframing</p>
             <h2>Wireframes validated user flows and functionality before moving into visual design.</h2>
             <p className="cp-l">Without research to validate assumptions, wireframes were the main tool for deciding whether a flow was ready for high fidelity. They went through several sprint iterations, reviewed with PMs and engineers to catch structural issues early.</p>
-            <Img src={wireframes} alt="Home screen wireframe" style={{ margin: '24px 0' }} />
+            <Img src={wireframes} alt="BrewContent home screen wireframe" style={{ margin: '24px 0' }} />
           </section>
 
           <section className="cp-sec" id="final">
@@ -134,7 +134,7 @@ export default function BrewContentPage() {
             <h3>Getting creators to their first export, faster.</h3>
             <p className="cp-l">The original creation process involved too many steps and unnecessary decisions. I simplified it into one streamlined flow, taking creators from entering a prompt to receiving their generated content with fewer clicks and less navigation.</p>
             <p className="cp-l">Since audience profiles directly influence content quality, I also made onboarding shorter and more guided, helping creators set up their profiles quickly and get to content creation sooner.</p>
-            <Img src={productDemo} alt="Home screen" style={{ margin: '24px 0' }} />
+            <Img src={productDemo} alt="BrewContent home screen final design" style={{ margin: '24px 0' }} />
             <h3>Version history as a creative safety net.</h3>
             <p className="cp-l">Content generation is an iterative process, so creators need the freedom to experiment without losing previous versions. The history view keeps all iterations accessible, allowing creators to compare earlier versions with their latest output.</p>
             <p className="cp-l">To build trust in AI-generated content, I designed a preview screen that shows exactly how posts will look when published, helping creators feel confident before sharing.</p>
@@ -143,8 +143,8 @@ export default function BrewContentPage() {
             <p className="cp-l">I built a scalable Figma design system using variables, Auto Layout, and reusable components to maintain consistent visuals and interactions across desktop and iOS while ensuring a similar experience on both platforms.</p>
             <Img src={versions} alt="Desktop templates screen" style={{ margin: '24px 0' }} />
             <div style={{ display: 'flex', gap: 20, justifyContent: 'space-between', flexWrap: 'wrap', margin: '24px 0' }}>
-              <Img src={ios1} alt="iOS screen" style={{ width: 'min(100%, 240px)' }} />
-              <Img src={ios2} alt="iOS screen" style={{ width: 'min(100%, 240px)' }} />
+              <Img src={ios1} alt="BrewContent iOS app screen" style={{ width: 'min(100%, 240px)' }} />
+              <Img src={ios2} alt="BrewContent iOS app screen" style={{ width: 'min(100%, 240px)' }} />
             </div>
           </section>
 

@@ -1,4 +1,5 @@
 import type { MouseEvent, ReactNode } from 'react'
+import { base, goHome } from '../route'
 import slackAi from '../assets/images/slack4.mp4'
 import process from '../assets/images/slackai/process.png'
 import principles from '../assets/images/slackai/principles.png'
@@ -35,8 +36,7 @@ const More = ({ children }: { children: ReactNode }) => (
 export default function SlackAiPage() {
   const toHome = (e: MouseEvent) => {
     e.preventDefault()
-    window.location.hash = '#projects'
-    setTimeout(() => document.getElementById('projects')?.scrollIntoView(), 50)
+    goHome()
   }
   const jump = (id: string) => (e: MouseEvent) => {
     e.preventDefault()
@@ -45,7 +45,7 @@ export default function SlackAiPage() {
   return (
     <div className="cp-pg">
       <div className="cp-top">
-        <span><a href="#projects" onClick={toHome}>Projects</a> / <b>Safety in Slack AI</b></span>
+        <span><a href={`${base}#projects`} onClick={toHome}>Projects</a> / <b>Safety in Slack AI</b></span>
         <span>Manvita Boyini</span>
       </div>
       <header className="cp-hero">
@@ -88,7 +88,7 @@ export default function SlackAiPage() {
               ['Ideate', 'Turned scenarios into speculative concepts and paper prototypes.'],
               ['Prototype', 'Wizard of Oz testing with students, then refined concepts.'],
             ]} />
-            <Img src={process} alt="Design process diagram" />
+            <Img src={process} alt="Slack AI design process: Explore, Speculate, Ideate, Prototype" />
           </section>
           <section className="cp-sec" id="research">
             <p className="cp-eb">Research</p>

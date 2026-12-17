@@ -1,4 +1,5 @@
 import type { MouseEvent, ReactNode } from 'react'
+import { base, goHome } from '../route'
 import scribblePet from '../assets/images/scribble2.mp4'
 import designFrame1 from '../assets/images/scribble/design-frame-1.avif'
 import designFrame2 from '../assets/images/scribble/design-frame-2.avif'
@@ -47,8 +48,7 @@ const More = ({ children }: { children: ReactNode }) => (
 export default function ScribblePetPage() {
   const toHome = (e: MouseEvent) => {
     e.preventDefault()
-    window.location.hash = '#projects'
-    setTimeout(() => document.getElementById('projects')?.scrollIntoView(), 50)
+    goHome()
   }
   const jump = (id: string) => (e: MouseEvent) => {
     e.preventDefault()
@@ -57,7 +57,7 @@ export default function ScribblePetPage() {
   return (
     <div className="cp-pg">
       <div className="cp-top">
-        <span><a href="#projects" onClick={toHome}>Projects</a> / <b>Scribble Pet</b></span>
+        <span><a href={`${base}#projects`} onClick={toHome}>Projects</a> / <b>Scribble Pet</b></span>
         <span>Manvita Boyini</span>
       </div>
       <header className="cp-hero">

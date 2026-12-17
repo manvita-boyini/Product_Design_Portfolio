@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { scrollToSection } from '../parallax'
+import { base, navigate } from '../route'
 
 interface Props {
   href?: string
@@ -15,7 +16,13 @@ export default function Button({ href, children }: Props) {
   const external = /^https?:\/\//.test(href)
   const onClick = href.startsWith('#') && !href.startsWith('#/')
     ? (e: React.MouseEvent) => { e.preventDefault(); scrollToSection(href.slice(1)) }
-    : undefined
+    : href.startsWith(`${base}projects/`)
+      ? (e: React.MouseEvent) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+          e.preventDefault()
+          navigate(href)
+        }
+      : undefined
   return (
     <a className="btn" href={href} onClick={onClick} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
       {children}

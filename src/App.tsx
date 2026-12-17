@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react'
 import { initParallax } from './parallax'
+import { currentSlug } from './route'
+import { applySeo } from './data/seo'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
 import Projects from './components/Projects'
@@ -14,29 +16,33 @@ import ScribblePetPage from './pages/ScribblePetPage'
 import SleepyPage from './pages/SleepyPage'
 import StorykiaPage from './pages/StorykiaPage'
 
+const projectPages: Record<string, () => React.JSX.Element> = {
+  clearpath: ClearPathPage,
+  'ai-marketing-tool': BrewContentPage,
+  'safety-in-slack-ai': SlackAiPage,
+  'scribble-pet': ScribblePetPage,
+  sleepy: SleepyPage,
+  storykia: StorykiaPage,
+}
 export default function App() {
-  const [route, setRoute] = useState(() => window.location.hash)
+  const [slug, setSlug] = useState(currentSlug)
   useEffect(() => {
-    const onHash = () => {
-      setRoute(window.location.hash)
-      if (window.location.hash.startsWith('#/')) window.scrollTo(0, 0)
+    const onRoute = () => {
+      const next = currentSlug()
+      setSlug(next)
+      if (next) window.scrollTo(0, 0)
     }
-    window.addEventListener('hashchange', onHash)
-    return () => window.removeEventListener('hashchange', onHash)
+    window.addEventListener('popstate', onRoute)
+    window.addEventListener('hashchange', onRoute)
+    return () => {
+      window.removeEventListener('popstate', onRoute)
+      window.removeEventListener('hashchange', onRoute)
+    }
   }, [])
-  const onClearPath = route === '#/projects/clearpath'
-  const onBrew = route === '#/projects/ai-marketing-tool'
-  const onSlack = route === '#/projects/safety-in-slack-ai'
-  const onScribble = route === '#/projects/scribble-pet'
-  const onSleepy = route === '#/projects/sleepy'
-  const onStorykia = route === '#/projects/storykia'
-  useEffect(() => (onClearPath || onBrew || onSlack || onScribble || onSleepy || onStorykia ? undefined : initParallax()), [onClearPath, onBrew, onSlack, onScribble, onSleepy, onStorykia])
-  if (onClearPath) return <ClearPathPage />
-  if (onBrew) return <BrewContentPage />
-  if (onSlack) return <SlackAiPage />
-  if (onScribble) return <ScribblePetPage />
-  if (onSleepy) return <SleepyPage />
-  if (onStorykia) return <StorykiaPage />
+  const Page = slug ? projectPages[slug] : undefined
+  useEffect(() => { applySeo(Page && slug ? slug : 'home') }, [Page, slug])
+  useEffect(() => (Page ? undefined : initParallax()), [Page])
+  if (Page) return <Page />
   return (
     <div className="wrap">
       <Nav />

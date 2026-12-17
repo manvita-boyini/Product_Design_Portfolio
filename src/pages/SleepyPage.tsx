@@ -1,4 +1,5 @@
 import type { MouseEvent } from 'react'
+import { base, goHome } from '../route'
 import sleepy from '../assets/images/sleep.mp4'
 import homeImg from '../assets/images/sleepy/home.gif'
 import soundsImg from '../assets/images/sleepy/sounds.gif'
@@ -70,8 +71,7 @@ const featureShots: [string, string][] = [['Sleep rating on the home screen', fe
 export default function SleepyPage() {
   const toHome = (e: MouseEvent) => {
     e.preventDefault()
-    window.location.hash = '#projects'
-    setTimeout(() => document.getElementById('projects')?.scrollIntoView(), 50)
+    goHome()
   }
   const jump = (id: string) => (e: MouseEvent) => {
     e.preventDefault()
@@ -80,7 +80,7 @@ export default function SleepyPage() {
   return (
     <div className="cp-pg">
       <div className="cp-top">
-        <span><a href="#projects" onClick={toHome}>Projects</a> / <b>Sleepy</b></span>
+        <span><a href={`${base}#projects`} onClick={toHome}>Projects</a> / <b>Sleepy</b></span>
         <span>Manvita Boyini</span>
       </div>
       <header className="cp-hero">
