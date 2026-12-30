@@ -108,8 +108,8 @@ const personJsonLd = {
 const websiteJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: SITE_NAME,
-  alternateName: 'Manvita Boyini Portfolio',
+  name: 'Manvita Boyini Design Portfolio',
+  alternateName: ['Manvita Boyini', 'Manvita Boyini Portfolio'],
   url: SITE_URL,
 }
 /** The managed block of head tags for one page (everything except charset, viewport and the Search Console tag). */
