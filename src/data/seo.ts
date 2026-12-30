@@ -23,7 +23,7 @@ export interface PageSeo {
 
 export const pages: Record<string, PageSeo> = {
   home: {
-    title: 'Manvita Boyini | Product Designer, UX, Accessibility & AI',
+    title: 'Manvita Boyini Design Portfolio',
     description:
       'Portfolio of Manvita Boyini, a Product Designer in Houston. Case studies in accessibility, responsible AI, K–12 EdTech, voice interfaces and AI-powered products.',
     path: '',
@@ -105,6 +105,13 @@ const personJsonLd = {
   ],
 }
 
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  alternateName: 'Manvita Boyini Portfolio',
+  url: SITE_URL,
+}
 /** The managed block of head tags for one page (everything except charset, viewport and the Search Console tag). */
 export function renderHead(p: PageSeo, withJsonLd = p.path === ''): string {
   const url = SITE_URL + p.path
@@ -128,7 +135,10 @@ export function renderHead(p: PageSeo, withJsonLd = p.path === ''): string {
     `<meta name="twitter:description" content="${esc(p.description)}" />`,
     `<meta name="twitter:image" content="${image}" />`,
   ]
-  if (withJsonLd) lines.push(`<script type="application/ld+json">${JSON.stringify(personJsonLd)}</script>`)
+  if (withJsonLd) {
+    lines.push(`<script type="application/ld+json">${JSON.stringify(websiteJsonLd)}</script>`)
+    lines.push(`<script type="application/ld+json">${JSON.stringify(personJsonLd)}</script>`)
+  }
   return lines.join('\n')
 }
 
